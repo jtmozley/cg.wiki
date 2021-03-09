@@ -3,11 +3,11 @@
 The purpose of this style guide is to convey a set of standards for which our code will be written and organized. The ultimate goal is shipping simple and clear code.
 
 ## Table of Contents
-* [Desctructuring](https://github.com/jtmozley/cg/wiki/Code-Style-Guide#destructuring)
+* [Destructuring](https://github.com/jtmozley/cg/wiki/Code-Style-Guide#destructuring)
 * [Functions](https://github.com/jtmozley/cg/wiki/Code-Style-Guide#functions)
 * [Components](https://github.com/jtmozley/cg/wiki/Code-Style-Guide#components)
 
-### Desctructuring
+### Destructuring
 
 ###### Arrays
 If a specific index is known destructuring is preferred
